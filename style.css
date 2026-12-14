@@ -1,0 +1,94 @@
+
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: white;
+    color: black;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #eeeeee;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Home */
+.home {
+    padding: 100px 40px;
+    background-color: #f5f5f5;
+}
+
+.home h1 {
+    color: blue;
+    font-size: 40px;
+}
+
+/* Sections */
+section {
+    padding: 40px;
+}
+
+.section-title {
+    text-align: center;
+    color: blue;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skill {
+    background-color: #eeeeee;
+    padding: 10px 20px;
+}
+
+/* Projects */
+.project-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.project-card {
+    background-color: #f5f5f5;
+    padding: 20px;
+    width: 250px;
+}
+
+/* Contact */
+.contact-content {
+    text-align: center;
+}
+
+/* Button */
+.btn {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 15px;
+}
